@@ -26,7 +26,7 @@ If the user or their problem is unclear, ask yourself "so what?" until it is cle
 
 4. **Convert it into the solution**: 
   - write one to maximum of three jargon-free sentences on what the user can do now. 
-  - Use maximum of 70 chars.
+  - Use a maximum of 70 chars in total.
   - Use plain and simple language.
   - Only claim what the feature supports.
 

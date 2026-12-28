@@ -7,6 +7,9 @@ A collection of interesting skills for Claude Code and other AI agents. I made t
 **Marketing**
 - [`so-what`](marketing/so-what/SKILL.md): turns a technical feature into the solution it gives the user.
 
+**Startup**
+- [`company-naming`](startup/company-naming/SKILL.md): brainstorms company, product or brand names, then checks the shortlist for conflicts in the Netherlands and Benelux.
+
 **Recruitment**
 - Coming soon.
 
